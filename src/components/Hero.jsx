@@ -1,3 +1,4 @@
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 import "../css/hero.css";
 
 function Hero() {
@@ -24,6 +25,25 @@ function Hero() {
 >
   Download Resume
 </a>
+<div className="social-icons">
+
+  <a
+    href="https://github.com/vasu-2000"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <FaGithub />
+  </a>
+
+  <a
+    href="https://www.linkedin.com/in/vaishnavi-vasu-a48594279"
+    target="_blank"
+    rel="noopener noreferrer"
+  >
+    <FaLinkedin />
+  </a>
+
+</div>
       </div>
       <div className="hero-right">
   <img src="/profile.jpeg" alt="Vaishnavi Vasu" />
